@@ -8,7 +8,7 @@ import sys
 import django
 
 # Add the project directory to Python path
-sys.path.append('/Users/divyansh/Travel Guide App/travelguide')
+sys.path.append('/Users/ayujsingh/Wanderlust/wanderlust-travel-guide/travelguide')
 
 # Set up Django environment
 os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'travelguide.settings')

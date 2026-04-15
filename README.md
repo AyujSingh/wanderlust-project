@@ -2,7 +2,7 @@
 
 A comprehensive Django-based travel application that combines AI-powered landmark identification with location-based exploration and travel planning features.
 
-**Creator:** Divyansh Chaudhary, MCS from UIUC
+**Creator:** Ayuj Singh
 
 ## Tutorial:
 
@@ -304,10 +304,10 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Creator
 
-**Divyansh Chaudhary**  
+**Ayuj Singh**  
 MCS from UIUC  
-- LinkedIn: [https://www.linkedin.com/in/divyansh7c](https://www.linkedin.com/in/divyansh7c)
-- GitHub: [https://github.com/itsDV7](https://github.com/itsDV7)
+- LinkedIn: [https://www.linkedin.com/in/ayuj-singh/](https://www.linkedin.com/in/ayuj-singh/)
+- GitHub: [https://github.com/AyujSingh](https://github.com/AyujSingh)
 
 ## 🙏 Acknowledgments
 
