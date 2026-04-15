@@ -305,7 +305,7 @@ This project is licensed under the MIT License.
 ## 👨‍💻 Creator
 
 **Ayuj Singh**  
-MCS from UIUC  
+
 - LinkedIn: [https://www.linkedin.com/in/ayuj-singh/](https://www.linkedin.com/in/ayuj-singh/)
 - GitHub: [https://github.com/AyujSingh](https://github.com/AyujSingh)
 
@@ -315,7 +315,7 @@ MCS from UIUC
 - Hugging Face for the transformer models
 - Google Places API for location services
 - Bootstrap team for the UI framework
-- UIUC for the academic foundation
+
 
 ---
 
